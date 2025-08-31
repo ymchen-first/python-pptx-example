@@ -15,9 +15,4 @@ def insert_an_photo_on_the_slide(slide: Slide,
                              width=image_width,
                              height= image_height
                              )
-    if type(image_file) == BytesIO:
-        try:
-            image_file.close()
-        except:
-            pass
     return pic
